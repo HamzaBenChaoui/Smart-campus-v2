@@ -1,0 +1,6 @@
+django>=4.2,<5.0
+djangorestframework>=3.14
+djangorestframework-simplejwt>=5.3
+djangorestframework-camel-case>=1.4
+django-cors-headers>=4.3
+firebase-admin>=6.2
